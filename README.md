@@ -1,6 +1,6 @@
 # ATrons · Software you can step inside
 
-[Explore the island](https://atrons.net/) · [Watch the 29-second tour](walkthrough.mp4) · [Visit the studio](https://atrons.net/studio) · [Try the inventory demo](https://atrons.net/stock)
+[Explore the island](https://atrons.net/) · [Watch the 30-second tour](walkthrough.mp4) · [Visit the studio](https://atrons.net/studio) · [Try the inventory demo](https://atrons.net/flow)
 
 I’m Abdullah Irshad, the developer behind ATrons. I built my studio website around a miniature alpine railway. Each stop lets you try one decision a person might face while using the software.
 
@@ -8,13 +8,13 @@ I’m Abdullah Irshad, the developer behind ATrons. I built my studio website ar
 
 ## A short ride through the site
 
-Start at the [warehouse](https://atrons.net/stock). Ship a batch while the Excel workbook is locked. Watch the local balance change, then release the lock and see the two records agree. I wanted the difference between a delayed sync and a lost shipment to be visible in a few seconds.
+Start at the [warehouse](https://atrons.net/flow). Ship a batch while the Excel workbook is locked. Watch the local balance change, then release the lock and see the two records agree. I wanted the difference between a delayed sync and a lost shipment to be visible in a few seconds.
 
-Back on the island, look at the loading bay. The warehouse remembers your actions during the visit. You can also start a track at the radio tower and take it with you on the train.
+Back on the island, look at the loading bay. The warehouse remembers your actions during the visit. Start a track at the radio tower and watch the signal ripple away from the antenna. The music follows you onto the train.
 
-| [ATrons Stock](https://atrons.net/stock) | [ATron Music](https://atrons.net/music) |
+| [ATrons Flow](https://atrons.net/flow) | [ATrons Music](https://atrons.net/music) |
 | --- | --- |
-| [![Interactive inventory and warehouse demonstration](screenshots/stock.jpg)](https://atrons.net/stock) | [![Interactive phone and music player](screenshots/music.jpg)](https://atrons.net/music) |
+| [![Interactive inventory and warehouse demonstration](screenshots/flow.jpg)](https://atrons.net/flow) | [![Interactive phone and music player](screenshots/music.jpg)](https://atrons.net/music) |
 | A Windows inventory workflow demonstrated with fictional stock. | A personal Android player. Save a track in the browser demo and simulate losing reception. The app is invitation-only. |
 
 | [K-13 Abdullah Plaza](https://atrons.net/k13) | [GENESIS — The First Winter](https://atrons.net/genesis) |
