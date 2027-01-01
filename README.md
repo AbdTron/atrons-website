@@ -1,10 +1,10 @@
 # ATrons · Software you can step inside
 
-[Explore the island](https://atrons.net/) · [Watch the 35-second tour](walkthrough.mp4) · [Visit the studio](https://atrons.net/studio) · [Try the inventory demo](https://atrons.net/flow)
+[Explore the island](https://atrons.net/) · [Watch the original 35-second tour](walkthrough.mp4) · [Visit the studio](https://atrons.net/studio) · [Try the inventory demo](https://atrons.net/flow)
 
-I’m Abdullah Irshad, the developer behind ATrons. I built my studio website around a miniature alpine railway. Each stop lets you try one decision a person might face while using the software.
+I’m Abdullah Irshad, the developer behind ATrons. I built my studio website around a miniature alpine railway. The five stops show how I build software, from a warehouse that keeps working when Excel is locked to a rent bill seen from both sides of the transaction.
 
-[![The ATrons island at golden hour, with a railway connecting the studio and four projects](screenshots/island.jpg)](https://atrons.net/)
+[![The ATrons island at golden hour, with a railway connecting the studio and five projects](screenshots/island.jpg)](https://atrons.net/)
 
 ## A short ride through the site
 
@@ -21,6 +21,16 @@ Back on the island, look at the loading bay. The warehouse remembers your action
 | --- | --- |
 | [![Architectural model of Abdullah Plaza](screenshots/k13.jpg)](https://atrons.net/k13) | [![Winter landscape and resident story](screenshots/genesis.jpg)](https://atrons.net/genesis) |
 | Separate the building into floors and compare a level with its plan. | Follow one story through eight residents. This scripted scene illustrates an experimental simulation in development. |
+
+## [ATrons Kiraya](https://atrons.net/kiraya)
+
+Look under the railway beside the warehouse. The three arches lead to Kiraya, an app I built for plaza owners and tenants. I wanted both people to be able to answer the same question at the end of the month. **Has this bill been paid?**
+
+[![ATrons Kiraya showing the owner’s overview alongside a tenant’s monthly bill for a fictional plaza](screenshots/kiraya.jpg)](https://atrons.net/kiraya)
+
+Switch between **Owner** and **Tenant** on the [Kiraya page](https://atrons.net/kiraya). The owner reviews and sends each floor’s bill. A tenant shares a payment photo, the owner confirms it, and the tenant gets a PDF receipt. The screenshots use fictional data.
+
+Kiraya supports English and Urdu. Owners and tenants use the same Android app. Tenants can also open their invitation in a browser on iPhone or desktop. Access requires an invitation from the plaza owner.
 
 ## Two ways to explore
 
